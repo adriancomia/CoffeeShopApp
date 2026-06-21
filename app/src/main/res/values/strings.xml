@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CoffeeShopApp</string>
+    <string name="choice_your_nfavorite_coffee">Choice your\nFavorite Coffee</string>
+    <string name="get_started">Get Started</string>
+    <string name="seach_here">Seach here...</string>
+    <string name="popular_coffes">Popular Coffes</string>
+    <string name="cart">Cart</string>
+    <string name="explorer">Explorer</string>
+    <string name="wishlist">Wishlist</string>
+    <string name="my_order">My Order</string>
+    <string name="profile">Profile</string>
+    <string name="popular_coffees">Popular Coffees</string>
+    <string name="title">title</string>
+</resources>

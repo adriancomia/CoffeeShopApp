@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/LightGrey"
+    android:padding="24dp"
+    tools:context=".Activity.VerificationActivity">
+
+
+    <ImageView
+        android:id="@+id/backBtn"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="24dp"
+        android:contentDescription="Go Back"
+        android:padding="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/back" />
+
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:text="ENTER VERIFICATION CODE"
+        android:textColor="@color/darkBrown"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/backBtn" />
+
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="We sent a 6-digit verification code to"
+        android:textColor="@color/darkBrown"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitle" />
+
+
+    <TextView
+        android:id="@+id/tvContactInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="+63 912 345 6789"
+        android:textColor="@color/darkBrown"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvSubtitle" />
+
+
+    <LinearLayout
+        android:id="@+id/otpContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvContactInfo">
+
+
+        <EditText
+            android:id="@+id/otp1"
+            style="@style/OtpBoxStyle"
+            android:layout_width="48dp"
+            android:layout_height="55dp"
+            android:hint="1"
+            android:inputType="number"
+            android:textColorHint="@android:color/transparent" />
+
+        <EditText
+            android:id="@+id/otp2"
+            style="@style/OtpBoxStyle"
+            android:layout_width="48dp"
+            android:layout_height="55dp"
+            android:hint="2"
+            android:inputType="number"
+            android:textColorHint="@android:color/transparent" />
+
+        <EditText
+            android:id="@+id/otp3"
+            style="@style/OtpBoxStyle"
+            android:layout_width="48dp"
+            android:layout_height="55dp"
+            android:hint="3"
+            android:inputType="number"
+            android:textColorHint="@android:color/transparent" />
+
+        <EditText
+            android:id="@+id/otp4"
+            style="@style/OtpBoxStyle"
+            android:layout_width="48dp"
+            android:layout_height="55dp"
+            android:hint="4"
+            android:inputType="number"
+            android:textColorHint="@android:color/transparent" />
+
+        <EditText
+            android:id="@+id/otp5"
+            style="@style/OtpBoxStyle"
+            android:layout_width="48dp"
+            android:layout_height="55dp"
+            android:hint="5"
+            android:inputType="number"
+            android:textColorHint="@android:color/transparent" />
+
+        <EditText
+            android:id="@+id/otp6"
+            style="@style/OtpBoxStyle"
+            android:layout_width="48dp"
+            android:layout_height="55dp"
+            android:hint="6"
+            android:inputType="number"
+            android:textColorHint="@android:color/transparent" />
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/tvTimer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="You may request a new code 01:28"
+        android:textColor="@color/darkBrown"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/otpContainer" />
+
+
+    <LinearLayout
+        android:id="@+id/passwordContainer"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_white_rounded"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTimer">
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:hint="Enter your password"
+            android:inputType="textPassword"
+            android:textColor="@color/darkBrown"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnVerify"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/bg_white_rounded"
+        android:backgroundTint="@color/darkBrown"
+        android:text="VERIFY"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/passwordContainer" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

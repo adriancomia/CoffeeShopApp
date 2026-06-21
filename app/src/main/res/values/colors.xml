@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+
+
+    <color name="coffeeDark">#8D7B68</color>
+    <color name="coffeeMedium">#A4907C</color>
+    <color name="coffeeLight">#C8B6A6</color>
+    <color name="coffeeCream">#F1DEC9</color>
+
+
+    <color name="darkBrown">@color/coffeeDark</color>
+    <color name="LightCream">@color/coffeeCream</color>
+    <color name="LightGrey">@color/coffeeCream</color>
+    <color name="orange">@color/coffeeDark</color>
+
+
+    <color name="inputBackground">@color/white</color>
+    <color name="cardBackground">@color/coffeeLight</color>
+    <color name="light_gray">#E0E0E0</color>
+
+
+    <color name="checkbox_active">@color/coffeeDark</color>
+    <color name="checkbox_inactive">@color/coffeeMedium</color>
+</resources>
