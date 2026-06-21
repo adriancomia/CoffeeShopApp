@@ -1,4 +1,4 @@
-# BrewHaven
+# CoffeeShopApp
 
 BrewHaven is a native Android e-commerce application built with Kotlin and Firebase. Designed with a warm, vintage aesthetic, the app handles the complete user journey—from product discovery and cart management to real-time delivery tracking using geospatial maps.
 
@@ -58,7 +58,7 @@ BrewHaven is a native Android e-commerce application built with Kotlin and Fireb
 
 1.  **Clone the repository**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/CoffeeShopApp.git](https://github.com/YOUR_USERNAME/CoffeeShopApp.git)
+    git clone https://github.com/adriancomia/CoffeeShopApp.git
     ```
 2.  **Firebase Setup**
     * Create a new project at [console.firebase.google.com](https://console.firebase.google.com/).
@@ -72,4 +72,4 @@ BrewHaven is a native Android e-commerce application built with Kotlin and Fireb
 ## Author
 
 **Adrian Comia**
-Built as a comprehensive demonstration of full-stack Android development skills, including CRUD operations, geospatial map integration, and backend logic.
+A solo final project for IPT102. Built as a comprehensive demonstration of full-stack Android development, featuring hands-on implementation of CRUD operations, geospatial map tracking, and backend data management.
