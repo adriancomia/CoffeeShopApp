@@ -72,4 +72,4 @@ BrewHaven is a native Android e-commerce application built with Kotlin and Fireb
 ## Author
 
 **Adrian Comia**
-A solo final project for IPT102. Built as a comprehensive demonstration of full-stack Android development, featuring hands-on implementation of CRUD operations, geospatial map tracking, and backend data management.
+A solo final project for IPT101. Built as a comprehensive demonstration of full-stack Android development, featuring hands-on implementation of CRUD operations, geospatial map tracking, and backend data management.
